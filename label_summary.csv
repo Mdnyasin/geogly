@@ -1,0 +1,4 @@
+class,label,number_of_labelled_cells,percentage
+Non-mineralized/background cells,0,169,68.42
+Mineralized cells,1,78,31.58
+Total,,247,100.00

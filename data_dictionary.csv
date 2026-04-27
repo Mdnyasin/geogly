@@ -1,0 +1,13 @@
+field_name,description,unit_or_type,source_or_note
+cell_id,Unique identifier for each collocated geophysical grid cell/voxel.,text/integer,Must be assigned from the actual processed grid.
+x_coordinate,Projected easting/x-coordinate of grid cell/voxel centre.,metres,Use WGS 84 UTM Zone 35S as reported in manuscript.
+y_coordinate,Projected northing/y-coordinate of grid cell/voxel centre.,metres,Use WGS 84 UTM Zone 35S as reported in manuscript.
+depth_m,Depth of cell/voxel centre below ground surface.,metres,Voxel depth spacing reported as 10 m in manuscript.
+TMI_nT,Total magnetic intensity value collocated at the grid cell/voxel.,nT,Aeromagnetic attribute reported as input feature.
+RTP_nT,Reduced-to-pole magnetic response collocated at the grid cell/voxel.,nT,Aeromagnetic attribute reported as input feature.
+first_vertical_derivative_1VD,First vertical derivative of the magnetic response.,processed derivative unit,Use exported value from the magnetic processing workflow.
+tilt_derivative_TDR,Tilt derivative response used as structural/geometric magnetic attribute.,radians or degrees,Use the unit exported from processing workflow and specify in README after real export.
+resistivity_ohm_m,IP--ERI-derived resistivity value collocated at the grid cell/voxel.,ohm m,Reported resistivity range in manuscript: 15.6 to 3053 ohm m.
+chargeability_mV_V,IP-derived chargeability value collocated at the grid cell/voxel.,mV/V,Reported chargeability range in manuscript: 1.8 to 10.7 mV/V.
+label,Borehole-constrained binary mineralization label.,0/1,0 = non-mineralized/background; 1 = mineralized.
+split,Model partition used for evaluation.,text,"Allowed values: train, validation, test, unlabeled."

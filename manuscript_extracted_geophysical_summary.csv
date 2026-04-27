@@ -1,0 +1,16 @@
+parameter,reported_value_or_range,unit,notes
+labelled_cells_total,247,cells,78 positive and 169 negative.
+positive_labelled_cells,78,cells,Mineralized cells.
+negative_labelled_cells,169,cells,Non-mineralized/background cells.
+unlabeled_cells_for_spatial_prediction,1284,cells,Retained for spatial prediction.
+voxel_size,25 x 25 x 10,m,Reported feature matrix/grid construction.
+aeromagnetic_grid_resolution,50 x 50,m,Reported original aeromagnetic grid.
+IP-ERI_profiles,8,profiles,Each profile reported as 700 m long.
+profile_length,700,m,IP-ERI profile length.
+line_spacing,100,m,IP-ERI line spacing.
+electrode_spacing,50,m,IP-ERI electrode spacing.
+resistivity_range,15.6-3053,ohm m,Reported inverted-section range.
+chargeability_range,1.8-10.7,mV/V,Reported inverted-section range.
+resistivity_RMS_error,<8,%,Reported inversion quality.
+chargeability_RMS_error,<0.6,%,Reported inversion quality.
+mineralized_interval_MTW4,118-153,m,Borehole-constrained mineralized interval used for labels.

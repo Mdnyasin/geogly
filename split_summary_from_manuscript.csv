@@ -1,0 +1,6 @@
+split,approx_total_cells_from_70_15_15,notes
+train,173,Approximate count from 70% of 247 labelled cells; exact cell IDs must be exported from actual split.
+validation,37,Approximate count from 15% of 247 labelled cells; exact cell IDs must be exported from actual split.
+test,37,Approximate count from 15% of 247 labelled cells; exact cell IDs must be exported from actual split.
+labelled_total,247,"Reported labelled cells: 78 positive, 169 negative."
+unlabeled_for_spatial_prediction,1284,Reported unlabeled cells retained for spatial prediction.

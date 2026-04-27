@@ -1,0 +1,11 @@
+model,accuracy_percent,precision_percent,recall_percent,f1_score_percent
+Threshold-Anomaly,75.29,73.18,71.30,72.23
+Fuzzy Logic,77.65,75.10,73.20,74.14
+WoE,78.99,76.22,74.50,75.35
+k-NN (k=5),80.64,77.90,76.10,76.99
+LR,83.60,80.92,78.50,79.69
+SVM (RBF kernel),85.27,82.40,81.10,81.74
+MLP (3 layers),86.19,83.80,85.20,84.49
+RF,88.23,84.11,86.20,85.14
+XGBoost,89.50,86.57,87.18,86.87
+GeoPhysML,92.10,89.40,90.20,89.80

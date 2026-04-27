@@ -1,0 +1,4 @@
+model_variant,accuracy_percent,precision_percent,recall_percent,f1_score_percent
+Baseline MLP,86.19,83.80,85.20,84.50
+MLP + auxiliary outputs,89.10,86.10,87.40,86.70
+Full GeoPhysML,92.10,89.40,90.20,89.80

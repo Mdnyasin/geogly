@@ -1,0 +1,15 @@
+model,metric,value,unit,notes
+GeoPhysML,Accuracy,92.10,%,Reported in manuscript.
+GeoPhysML,Precision,89.40,%,Reported in manuscript.
+GeoPhysML,Recall,90.20,%,Reported in manuscript.
+GeoPhysML,F1-score,89.80,%,Corrected and reported in manuscript.
+GeoPhysML,ROC-AUC,0.96,unitless,Reported in manuscript.
+GeoPhysML,MAE,0.042,probability error,Reported probability-based error metric.
+GeoPhysML,MSE,0.0031,probability error squared,Reported probability-based error metric.
+GeoPhysML,RMSE,0.056,probability error,Reported probability-based error metric.
+XGBoost,Accuracy,89.50,%,Reported baseline model performance.
+XGBoost,Precision,86.57,%,Reported baseline model performance.
+XGBoost,Recall,87.18,%,Reported baseline model performance.
+XGBoost,F1-score,86.87,%,Corrected value from precision and recall.
+GeoPhysML_vs_XGBoost,Accuracy improvement,2.60,percentage points,Reported in manuscript.
+GeoPhysML_vs_XGBoost,F1-score improvement,2.93,percentage points,Reported in manuscript.
